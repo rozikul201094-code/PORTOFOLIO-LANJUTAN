@@ -62,9 +62,6 @@ portfolio/
 - Dasar pemrograman.
 - HTML, CSS, dan JavaScript.
 - Dasar jaringan komputer.
-- Linux dan Command Line.
-- Dasar keamanan web.
-- Pengenalan tools keamanan.
 - Pengembangan website.
 
 ## 🎯 Tujuan
